@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>Company Search | FileSure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="FileSure home"><span class="brand-mark">F</span><span>filesure<span class="brand-dot">.</span></span></a>
+    <span class="top-note">Company intelligence, made clear</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> COMPANY DIRECTORY</div>
+      <h1>Find the right company.<br><span>Even if you get the name wrong.</span></h1>
+      <p class="hero-copy">Search registered names, previous names or company identification numbers across the directory.</p>
+
+      <div class="search-panel">
+        <label class="sr-only" for="searchInput">Search companies</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="Try a company name, old name or CIN…" maxlength="180">
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search" hidden>×</button>
+        <kbd>ENTER</kbd>
+      </div>
+      <div class="search-hint"><span class="spark">✦</span> Typo-friendly search · Try partial names · Search by company number</div>
+    </section>
+
+    <section class="workspace" aria-label="Company search results">
+      <div class="toolbar">
+        <div class="results-heading">
+          <h2>Company results</h2>
+          <p id="resultSummary" aria-live="polite">Loading company records…</p>
+        </div>
+        <div class="filters">
+          <label><span>STATE</span><select id="stateFilter"><option value="">All states</option></select></label>
+          <label><span>STATUS</span><select id="statusFilter"><option value="">All statuses</option></select></label>
+        </div>
+      </div>
+
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="results" class="results-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3 id="emptyTitle">No companies found</h3>
+        <p id="emptyMessage">Try a shorter name, check the spelling, or search using the company number.</p>
+        <button id="resetBtn" class="secondary-btn" type="button">Clear search and filters</button>
+      </div>
+      <div class="footer-note"><span class="shield">✓</span> Search results are based on the supplied company dataset.</div>
+    </section>
+
+    <section class="data-tools">
+      <div><strong>Using the supplied dataset</strong><p id="dataStatus">Preparing company records…</p></div>
+      <label class="upload-btn" for="csvUpload">Upload company CSV</label>
+      <input id="csvUpload" type="file" accept=".csv,text/csv">
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FileSure Company Search</span><span>Built for clear company discovery</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
