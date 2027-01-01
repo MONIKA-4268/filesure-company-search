@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Design a hybrid fuzzy-search algorithm that combines Levenshtein distance, token-based similarity, and exact matching. Explain how to assign weights and ranking scores so that the most relevant company appears first.
 Hybrid Fuzzy-Search Algorithm for Company Name Matching
 1. Introduction
@@ -2028,3 +2029,7 @@ A prioritised list of changes before submission.
 My final advice: Don't spend your time adding more libraries yet. First prove that your company identification is correct, your data is preserved, and your search implementation actually works. Performance optimisation comes after correctness.
 
 That is the standard I would apply when reviewing a real software engineer's work.
+=======
+https://claude.ai/share/4d54c642-448a-4
+https://chatgpt.com/share/6b365f5c-8860-83ee-8bd2-acfa256b72e254c-bf52-64b8be9b5135
+>>>>>>> 6dbb1e4 (Add original AI chat transcripts)
